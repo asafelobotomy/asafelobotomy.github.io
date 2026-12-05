@@ -2002,8 +2002,8 @@
         "NVIDIA SHIELD TV",
         "CLI"
       ],
-      "tag": "Debloat and relaunch your NVIDIA SHIELD TV Pro, safely.",
-      "what": "Buckler is an ADB command-line tool and a custom HOME launcher for the SHIELD TV Pro. Every change is journaled and reversible, OTA drift is detected, and the box is never left without a home screen. It keeps NVIDIA AI upscaling, Play and Chromecast working.",
+      "tag": "A redesign of the NVIDIA SHIELD TV Pro: a new Home screen, debloated safely.",
+      "what": "Buckler redesigns the SHIELD TV Pro. Its own Home launcher replaces the stock one, with widgets, screensavers, colour schemes, fonts and icon packs from bucklerStore. An ADB command-line tool debloats the box underneath: every change is journaled and reversible, OTA drift is detected, and the box is never left without a home screen. It keeps NVIDIA AI upscaling, Play and Chromecast working.",
       "features": [
         {
           "title": "Probe & audit",
@@ -2024,6 +2024,10 @@
         {
           "title": "Tidy",
           "text": "Find unused apps, clear caches, install open icon packs."
+        },
+        {
+          "title": "bucklerStore",
+          "text": "Widgets, screensavers, colour schemes, fonts and icon packs, on the TV or with buckler store."
         }
       ],
       "install": [
