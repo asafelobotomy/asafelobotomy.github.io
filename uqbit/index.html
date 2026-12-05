@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>uQbit · aSafeLobotomy</title>
+  <meta name="description" content="uQ&#x27;s torrent app: qBittorrent&#x27;s engine in the background, a Qt Quick window up front.">
+  <link rel="canonical" href="https://asafelobotomy.github.io/uqbit/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="uQbit · aSafeLobotomy">
+  <meta property="og:description" content="uQ&#x27;s torrent app: qBittorrent&#x27;s engine in the background, a Qt Quick window up front.">
+  <meta property="og:url" content="https://asafelobotomy.github.io/uqbit/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Syne:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="logo" href="/">a<i>safe</i>lobotomy</a>
+  <nav class="main" aria-label="Primary">
+    <a href="/#apps">Apps</a>
+    <a href="/#shipping">Releases</a>
+    <a href="/#support">Support</a>
+    <a href="https://github.com/asafelobotomy">GitHub</a>
+  </nav>
+  <a class="btn btn-kofi btn-sm" href="https://ko-fi.com/U5R225QZH3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M10 11.5c-.8-.9-2.4-.4-2.4.9 0 1.1 2.4 2.6 2.4 2.6s2.4-1.5 2.4-2.6c0-1.3-1.6-1.8-2.4-.9Z" fill="currentColor"/></svg>Ko-fi</a>
+</div></header>
+<main id="main">
+<div class="app-head"><div class="wrap">
+  <div class="crumb"><a href="/#apps">Apps</a> / uQ</div>
+  <div class="app-title"><img src="/assets/img/uqbit.webp" alt="" loading="lazy" class=""><div><h1>uQbit</h1><p class="tl">uQ&#x27;s torrent app: qBittorrent&#x27;s engine in the background, a Qt Quick window up front.</p></div></div>
+  <div class="ctas"><a class="btn btn-primary" href="https://github.com/asafelobotomy/uqbit/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download v0.8.0</a><a class="btn btn-ghost" href="https://github.com/asafelobotomy/uqbit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>Source on GitHub</a><a class="btn btn-kofi btn-ghost" href="https://ko-fi.com/U5R225QZH3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M10 11.5c-.8-.9-2.4-.4-2.4.9 0 1.1 2.4 2.6 2.4 2.6s2.4-1.5 2.4-2.6c0-1.3-1.6-1.8-2.4-.9Z" fill="currentColor"/></svg>Support</a></div>
+</div></div>
+<div class="wrap app-body">
+  <div class="doc">
+    <section><h2>What it does</h2><p>uQbit doesn&#x27;t reimplement BitTorrent. It runs qbittorrent-nox in a profile of its own and talks to it over its Web API on 127.0.0.1. You get qBittorrent&#x27;s engine with a window that follows the uQ theme. The engine can keep seeding after the window closes, in a sandboxed systemd user service.</p></section>
+    
+    <section><h2>Screenshots</h2><div class="gallery"><figure><img src="/assets/img/shot-uqbit-1.webp" alt="The torrent list" loading="lazy"><figcaption>The torrent list</figcaption></figure><figure><img src="/assets/img/shot-uqbit-2.webp" alt="Search with qBittorrent&#x27;s plugins" loading="lazy"><figcaption>Search with qBittorrent&#x27;s plugins</figcaption></figure><figure><img src="/assets/img/shot-uqbit-3.webp" alt="Privacy settings" loading="lazy"><figcaption>Privacy settings</figcaption></figure></div></section>
+    <section><h2>Features</h2><div class="features"><div><b>Opens links and files</b><span>Magnet links and .torrent files from the browser, Files, the command line or a drop.</span></div><div><b>Privacy by default</b><span>Encryption required, anonymous mode on, and a weekly-refreshed blocklist of bad peers.</span></div><div><b>VPN only</b><span>Optionally binds torrents to the VPN interface, so nothing leaks when it drops.</span></div><div><b>Virus scan</b><span>Scans finished downloads with oysterAV or ClamAV and stops a torrent with a threat.</span></div><div><b>Plugin search</b><span>Searches with qBittorrent&#x27;s plugins, sorted by seeds, added with one click.</span></div><div><b>Fits into uQ</b><span>A status icon, a quick tile and a Settings page under Apps › Torrents.</span></div></div></section>
+    <section data-tabs><h2>Install</h2>
+      <div class="tabs" role="tablist" hidden><button role="tab" type="button" aria-selected="true">Arch (AUR)</button><button role="tab" type="button" aria-selected="false">Flatpak</button><button role="tab" type="button" aria-selected="false">AppImage</button></div>
+      <div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">Arch (AUR)</p><div class="codebox"><pre>yay -S uqbit</pre></div></div><div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">Flatpak</p><div class="codebox"><pre>flatpak install --user uqbit.flatpak</pre></div></div><div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">AppImage</p><div class="codebox"><pre>chmod +x uqbit-x86_64.AppImage
+./uqbit-x86_64.AppImage</pre></div></div>
+      <p class="inst-note">Needs qbittorrent-nox 4.6 or newer (5.x preferred), and Python for search. The Flatpak and AppImage ship the engine inside.</p>
+    </section>
+    
+    
+    <section><h2>Documentation</h2><div class="doclinks">
+      <a href="https://github.com/asafelobotomy/uqbit#readme">README<small>full reference</small></a><a href="https://github.com/asafelobotomy/uqbit/blob/main/SECURITY.md">Security<small>SECURITY.md</small></a><a href="https://github.com/asafelobotomy/uqbit/blob/main/CHANGELOG.md">Changelog<small>CHANGELOG.md</small></a><a href="https://github.com/asafelobotomy/uqbit/issues">Issues<small>bugs &amp; ideas</small></a>
+    </div></section>
+  </div>
+  <aside class="side">
+    <div class="factbox"><dl>
+      <dt>Version</dt><dd>v0.8.0</dd><dt>Released</dt><dd>5 Dec 2026</dd>
+      <dt>Built with</dt><dd>C++ · Qt Quick</dd>
+      <dt>Licence</dt><dd>GPL-3.0-or-later</dd>
+      <dt>Runs on</dt><dd>Linux desktop, CLI, systemd, Flatpak, AppImage</dd>
+    </dl></div>
+    <div class="kofi-card"><p>Free and open source. If uQbit helps you, a coffee helps the next release.</p><a class="btn btn-kofi " href="https://ko-fi.com/U5R225QZH3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M10 11.5c-.8-.9-2.4-.4-2.4.9 0 1.1 2.4 2.6 2.4 2.6s2.4-1.5 2.4-2.6c0-1.3-1.6-1.8-2.4-.9Z" fill="currentColor"/></svg>Support on Ko-fi</a></div>
+    <div><p class="eyebrow" style="margin-bottom:.7rem">Also in uQ</p><div class="related"><a href="/uq/"><span class="glyph " aria-hidden="true">U</span>uQ</a><a href="/kyko/"><img src="/assets/img/kyko.webp" alt="" loading="lazy" class="">kyko</a><a href="/uqportal/"><img src="/assets/img/uqportal.webp" alt="" loading="lazy" class="">uQportal</a><a href="/uqtasks/"><img src="/assets/img/uqtasks.webp" alt="" loading="lazy" class="">uQ Tasks</a><a href="/uqview/"><img src="/assets/img/uqview.webp" alt="" loading="lazy" class="">uQview</a><a href="/uqword/"><img src="/assets/img/uqword.webp" alt="" loading="lazy" class="">uQword</a><a href="/reelo/"><img src="/assets/img/reelo.webp" alt="" loading="lazy" class="">reelo</a><a href="/uqfed/"><span class="glyph " aria-hidden="true">U</span>uQfed</a></div></div>
+  </aside>
+</div>
+</main>
+<footer class="site"><div class="wrap">
+  <span>Made by <a href="https://github.com/asafelobotomy">@asafelobotomy</a>. Apps are open source under their own licences.</span>
+  <span><a href="https://ko-fi.com/U5R225QZH3">Ko-fi</a> · <a href="https://github.com/asafelobotomy?tab=repositories">All repositories</a></span>
+</div></footer>
+</body>
+</html>

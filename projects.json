@@ -2,6 +2,8 @@
   "owner": "asafelobotomy",
   "kofi": "https://ko-fi.com/U5R225QZH3",
   "categories": {
+    "uq": "uQ",
+    "bindle": "bindle",
     "games": "Games & ROMs",
     "media": "Downloads & media",
     "system": "System & security",
@@ -9,6 +11,1047 @@
     "dev": "Developer tools"
   },
   "apps": [
+    {
+      "id": "uq",
+      "name": "uQ",
+      "cat": "uq",
+      "lang": "Rust · Quickshell",
+      "ver": "v0.3.72",
+      "date": "2026-12-05",
+      "lic": "MIT",
+      "platforms": [
+        "Linux desktop",
+        "Hyprland",
+        "AUR"
+      ],
+      "tag": "A themeable Hyprland desktop with its own shell, Settings app and login screen.",
+      "what": "uQ turns stock Hyprland into a complete desktop. A session daemon, uqd, owns the theme, the dark and light schedule, per-workspace layouts and every setting, and records each change so you can undo it. On top sit a Quickshell bar and launcher, a Settings app that other apps can add pages to, and a login screen for greetd.",
+      "features": [
+        {
+          "title": "Seven paired themes",
+          "text": "Gruvbox, Dracula, Matcha and more, each dark and light, all meeting WCAG AA contrast."
+        },
+        {
+          "title": "Six window layouts",
+          "text": "Dwindle, master, scrolling, monocle, grid or columns, chosen per workspace."
+        },
+        {
+          "title": "Themes other apps",
+          "text": "Qt, KDE, GTK, libadwaita and Flatpak apps follow uQ's colours, fonts and icons."
+        },
+        {
+          "title": "History and undo",
+          "text": "Every change is recorded with its origin, and restore points bring old settings back."
+        },
+        {
+          "title": "Profiles",
+          "text": "Named sets of settings you turn on together and switch with one command."
+        },
+        {
+          "title": "Saved display arrangements",
+          "text": "Screens are matched by make, model and serial, and switch when you plug them in."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S uq"
+        },
+        {
+          "label": "From a checkout",
+          "code": "scripts/build-local-pkg.sh --package uq-hyprland-pin -si\nscripts/build-local-pkg.sh -si\nuqctl setup"
+        },
+        {
+          "label": "Login screen",
+          "code": "run0 pacman -S greetd && run0 uqctl greeter enable"
+        }
+      ],
+      "installNote": "For Arch and Manjaro. Hyprland is pinned to 0.56.2 to 0.57.x through uq-hyprland-pin, and the first login to the uQ session runs setup for you.",
+      "docs": [
+        {
+          "title": "Login screen",
+          "path": "docs/greeter.md",
+          "url": "https://github.com/asafelobotomy/uq/blob/main/docs/greeter.md"
+        },
+        {
+          "title": "Integrating apps",
+          "path": "docs/integrating.md",
+          "url": "https://github.com/asafelobotomy/uq/blob/main/docs/integrating.md"
+        },
+        {
+          "title": "Settings pages",
+          "path": "docs/settings-pages.md",
+          "url": "https://github.com/asafelobotomy/uq/blob/main/docs/settings-pages.md"
+        },
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/uq/blob/main/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "kyko",
+      "name": "kyko",
+      "cat": "uq",
+      "icon": "/assets/img/kyko.webp",
+      "lang": "Rust · Qt Quick",
+      "ver": "v1.4.3",
+      "date": "2026-12-05",
+      "lic": "MIT",
+      "platforms": [
+        "Linux desktop",
+        "Wayland",
+        "CLI",
+        "systemd"
+      ],
+      "tag": "A drop-down terminal for uQ and other Wayland desktops, in the manner of Yakuake.",
+      "what": "One key slides kyko down from the top of the screen, and the same key hides it with its sessions still running. Shells live in a separate daemon, kykod, so the drop-down keeps them while hidden. It also runs as a normal window, with its own tabs and split panes, and follows uQ's theme live.",
+      "features": [
+        {
+          "title": "Drop-down or window",
+          "text": "Slides in from any edge or the middle, or runs as a plain window."
+        },
+        {
+          "title": "Tabs and splits",
+          "text": "Drag the dividers, zoom a pane, or type into every pane at once."
+        },
+        {
+          "title": "Images in the terminal",
+          "text": "kitty's graphics protocol and sixel, so chafa, yazi and ranger show pictures."
+        },
+        {
+          "title": "Shell integration",
+          "text": "Jump between prompts and get notified when a long command finishes."
+        },
+        {
+          "title": "Suggestions as you type",
+          "text": "The rest of a command you ran before, in grey, in any shell."
+        },
+        {
+          "title": "Remote control",
+          "text": "kyko @ commands like kitty @, over a socket only you can open."
+        }
+      ],
+      "install": [
+        {
+          "label": "Arch (AUR)",
+          "code": "yay -S kyko"
+        },
+        {
+          "label": "Start at login",
+          "code": "systemctl --user enable --now kykod.service kyko.service"
+        },
+        {
+          "label": "From source",
+          "code": "cargo build --workspace --locked\ncargo test --workspace --locked"
+        }
+      ],
+      "installNote": "On Hyprland the toggle key (F12 by default) is bound for you; on other desktops bind a key to kyko toggle.",
+      "docs": [
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/kyko/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "Security",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/kyko/blob/main/SECURITY.md"
+        },
+        {
+          "title": "Contributing",
+          "path": "CONTRIBUTING.md",
+          "url": "https://github.com/asafelobotomy/kyko/blob/main/CONTRIBUTING.md"
+        }
+      ]
+    },
+    {
+      "id": "uqportal",
+      "name": "uQportal",
+      "cat": "uq",
+      "icon": "/assets/img/uqportal.webp",
+      "lang": "C++ · Qt Quick",
+      "ver": "v0.10.1",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux desktop",
+        "xdg-desktop-portal",
+        "AUR"
+      ],
+      "tag": "uQ's file manager, file picker and Open with dialog, in the uQ theme.",
+      "what": "uQportal is a file manager and an xdg-desktop-portal backend. Firefox, Chromium, Electron apps and every Flatpak ask the portal for their Open, Save and Open with dialogs, and on uQ those now come from uQportal instead of GTK. The picker is the same folder view as the file manager, and it follows theme changes live. It is new, so Dolphin stays uQ's default file manager for now.",
+      "shots": [
+        {
+          "src": "/assets/img/shot-uqportal-1.webp",
+          "caption": "The file manager, dragging files onto a folder."
+        },
+        {
+          "src": "/assets/img/shot-uqportal-2.webp",
+          "caption": "An app's Open dialog, searching the folder."
+        },
+        {
+          "src": "/assets/img/shot-uqportal-3.webp",
+          "caption": "Two folders side by side (F3)."
+        }
+      ],
+      "features": [
+        {
+          "title": "Open and Save",
+          "text": "Search as you type, file type filters, previews, and Replace before overwriting."
+        },
+        {
+          "title": "Safe file jobs",
+          "text": "Asks before replacing, shows copy progress with Stop, and Ctrl+Z undoes."
+        },
+        {
+          "title": "Never freezes",
+          "text": "Folders load in the background, and a lost network drive just says it is waiting."
+        },
+        {
+          "title": "Shared with other managers",
+          "text": "Clipboard, bookmarks and thumbnails work with Dolphin, Nautilus and Thunar."
+        },
+        {
+          "title": "File manager extras",
+          "text": "Tabs, split view, trash, archives, batch rename and network folders."
+        },
+        {
+          "title": "Admin folders",
+          "text": "Changes in /etc ask for the password; the window never runs as root."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S uqportal"
+        },
+        {
+          "label": "Use its dialogs",
+          "code": "uqportal enable     # apps that ask the portal get uQ's dialogs\nuqportal disable    # back to the dialogs they used before\nuqportal status"
+        },
+        {
+          "label": "Build",
+          "code": "cmake -B build -G Ninja && cmake --build build && ctest --test-dir build"
+        }
+      ],
+      "installNote": "Building needs Qt 6.9 or newer. Firefox outside Flatpak only uses the portal with GTK_USE_PORTAL=1, which uQ sets for its session.",
+      "docs": [
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/uqportal/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "Security policy",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/uqportal/blob/main/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "id": "uqtasks",
+      "name": "uQ Tasks",
+      "cat": "uq",
+      "icon": "/assets/img/uqtasks.webp",
+      "lang": "C++ · Qt Quick",
+      "ver": "v0.2.3",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux desktop",
+        "AUR",
+        "CLI"
+      ],
+      "tag": "uQ's task manager: what is running, grouped by app, with End task.",
+      "what": "uQ Tasks shows what is running, grouped by the app it belongs to, with each app's processor, memory and graphics use. It shows the priority scdr gave each app and lets you change it. It replaces GNOME System Monitor, Plasma System Monitor and btop on uQ, and opens from the system monitor in uQ's bar.",
+      "shots": [
+        {
+          "src": "/assets/img/shot-uqtasks-1.webp",
+          "caption": "Apps with their processor, memory and graphics use."
+        },
+        {
+          "src": "/assets/img/shot-uqtasks-2.webp",
+          "caption": "The Performance view, showing each processor core."
+        },
+        {
+          "src": "/assets/img/shot-uqtasks-3.webp",
+          "caption": "scdr's scheduler in the Performance view."
+        }
+      ],
+      "features": [
+        {
+          "title": "Apps, not processes",
+          "text": "Processes group under their app by systemd scope, window or service."
+        },
+        {
+          "title": "Per-app use",
+          "text": "Processor, memory and graphics use, refreshed every 1, 2 or 5 seconds."
+        },
+        {
+          "title": "Performance view",
+          "text": "A graph for every core, disk, network adapter and graphics card."
+        },
+        {
+          "title": "scdr priorities",
+          "text": "See what scdr gave each app and why, and set a new profile."
+        },
+        {
+          "title": "Careful End task",
+          "text": "Asks first, and warns before ending the session, sound or network."
+        },
+        {
+          "title": "Command line",
+          "text": "List apps by use as text or JSON, and change settings."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S uqtasks"
+        },
+        {
+          "label": "Command line",
+          "code": "uqtasks list [--all] [--json]\nuqtasks show PID|scheduler"
+        },
+        {
+          "label": "Build",
+          "code": "cmake -B build -G Ninja\ncmake --build build\nctest --test-dir build"
+        }
+      ],
+      "installNote": "Needs Qt 6.7 or newer. scdr is optional; without it the Priority column is empty.",
+      "docs": [
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/uqtasks/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "Security policy",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/uqtasks/blob/main/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "id": "uqview",
+      "name": "uQview",
+      "cat": "uq",
+      "icon": "/assets/img/uqview.webp",
+      "lang": "Rust · Qt Quick",
+      "ver": "v0.3.0",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux desktop",
+        "AUR",
+        "Flatpak",
+        "AppImage"
+      ],
+      "tag": "A fast picture and PDF viewer for uQ that can mark up screenshots.",
+      "what": "uQview opens a picture and steps through its folder. It decodes pictures at screen size and the next ones ahead, so stepping is instant. It also reads PDFs, and its Mark up mode lets you draw on screenshots and hide passwords before you share them. It replaces Gwenview and Okular on uQ.",
+      "features": [
+        {
+          "title": "Instant stepping",
+          "text": "Next and previous pictures are decoded ahead; animated GIF, WebP and APNG play."
+        },
+        {
+          "title": "Mark up",
+          "text": "Pen, arrows, boxes, text, numbered badges, pixelate and crop, with undo."
+        },
+        {
+          "title": "PDF viewer",
+          "text": "Find text, table of contents, thumbnails, links and locked PDFs."
+        },
+        {
+          "title": "Tabs",
+          "text": "Pictures opened while uQview runs open as new tabs in the same window."
+        },
+        {
+          "title": "Set as wallpaper",
+          "text": "Sends the picture straight to uQ's wallpaper setting."
+        },
+        {
+          "title": "Many formats",
+          "text": "PNG, JPEG, WebP and SVG, plus AVIF, HEIF, JPEG XL and PSD through plugins."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S uqview"
+        },
+        {
+          "label": "Flatpak",
+          "code": "flatpak install --user uqview.flatpak"
+        },
+        {
+          "label": "AppImage",
+          "code": "chmod +x uqview-x86_64.AppImage\n./uqview-x86_64.AppImage"
+        }
+      ],
+      "installNote": "The Flatpak and AppImage files are on each release and run on other distributions; Set as wallpaper needs uQ's uqctl, which the Flatpak cannot reach.",
+      "docs": [
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/uqview/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "Security policy",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/uqview/blob/main/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "id": "uqword",
+      "name": "uQword",
+      "cat": "uq",
+      "icon": "/assets/img/uqword.webp",
+      "lang": "C++ · Qt Quick",
+      "ver": "v0.2.0",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux desktop",
+        "AUR",
+        "Flatpak",
+        "AppImage"
+      ],
+      "tag": "uQ's text editor for notes, plain text, code and formatted documents.",
+      "what": "uQword is a quick editor that follows the uQ theme. It colours code in hundreds of languages, previews Markdown as you type, keeps a notes folder at hand and writes formatted .odt documents. Every unsaved edit is kept as you type, so nothing is lost after a crash. It replaces KWrite and Marknote on uQ.",
+      "shots": [
+        {
+          "src": "/assets/img/shot-uqword-1.webp",
+          "caption": "Code with syntax colours in the uQ theme."
+        },
+        {
+          "src": "/assets/img/shot-uqword-2.webp",
+          "caption": "Markdown with the live preview, in a light theme."
+        },
+        {
+          "src": "/assets/img/shot-uqword-3.webp",
+          "caption": "The notes panel."
+        }
+      ],
+      "features": [
+        {
+          "title": "Code colours",
+          "text": "Hundreds of languages through KSyntaxHighlighting, in the theme's colours."
+        },
+        {
+          "title": "Markdown preview",
+          "text": "A formatting bar and a live preview beside the text."
+        },
+        {
+          "title": "Notes panel",
+          "text": "Your notes folder, newest first, with search and New note."
+        },
+        {
+          "title": "Formatted documents",
+          "text": "Fonts, headings, lists and alignment, saved as .odt or exported to PDF."
+        },
+        {
+          "title": "Nothing is lost",
+          "text": "Unsaved text is kept as you type and comes back after a crash."
+        },
+        {
+          "title": "Vim or nano keys",
+          "text": "Vim's modes and motions, or nano's cut, paste and key bar."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S uqword"
+        },
+        {
+          "label": "Flatpak",
+          "code": "flatpak install --user uqword.flatpak"
+        },
+        {
+          "label": "AppImage",
+          "code": "chmod +x uqword-x86_64.AppImage\n./uqword-x86_64.AppImage"
+        }
+      ],
+      "installNote": "The Flatpak and AppImage files are on each release; saving as administrator needs pkexec on the host, so it does not work in the Flatpak.",
+      "docs": [
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/uqword/blob/main/CHANGELOG.md"
+        },
+        {
+          "title": "Security policy",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/uqword/blob/main/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "id": "uqbit",
+      "name": "uQbit",
+      "cat": "uq",
+      "icon": "/assets/img/uqbit.webp",
+      "lang": "C++ · Qt Quick",
+      "ver": "v0.8.0",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux desktop",
+        "CLI",
+        "systemd",
+        "Flatpak",
+        "AppImage"
+      ],
+      "tag": "uQ's torrent app: qBittorrent's engine in the background, a Qt Quick window up front.",
+      "what": "uQbit doesn't reimplement BitTorrent. It runs qbittorrent-nox in a profile of its own and talks to it over its Web API on 127.0.0.1. You get qBittorrent's engine with a window that follows the uQ theme. The engine can keep seeding after the window closes, in a sandboxed systemd user service.",
+      "shots": [
+        {
+          "src": "/assets/img/shot-uqbit-1.webp",
+          "caption": "The torrent list"
+        },
+        {
+          "src": "/assets/img/shot-uqbit-2.webp",
+          "caption": "Search with qBittorrent's plugins"
+        },
+        {
+          "src": "/assets/img/shot-uqbit-3.webp",
+          "caption": "Privacy settings"
+        }
+      ],
+      "features": [
+        {
+          "title": "Opens links and files",
+          "text": "Magnet links and .torrent files from the browser, Files, the command line or a drop."
+        },
+        {
+          "title": "Privacy by default",
+          "text": "Encryption required, anonymous mode on, and a weekly-refreshed blocklist of bad peers."
+        },
+        {
+          "title": "VPN only",
+          "text": "Optionally binds torrents to the VPN interface, so nothing leaks when it drops."
+        },
+        {
+          "title": "Virus scan",
+          "text": "Scans finished downloads with oysterAV or ClamAV and stops a torrent with a threat."
+        },
+        {
+          "title": "Plugin search",
+          "text": "Searches with qBittorrent's plugins, sorted by seeds, added with one click."
+        },
+        {
+          "title": "Fits into uQ",
+          "text": "A status icon, a quick tile and a Settings page under Apps › Torrents."
+        }
+      ],
+      "install": [
+        {
+          "label": "Arch (AUR)",
+          "code": "yay -S uqbit"
+        },
+        {
+          "label": "Flatpak",
+          "code": "flatpak install --user uqbit.flatpak"
+        },
+        {
+          "label": "AppImage",
+          "code": "chmod +x uqbit-x86_64.AppImage\n./uqbit-x86_64.AppImage"
+        }
+      ],
+      "installNote": "Needs qbittorrent-nox 4.6 or newer (5.x preferred), and Python for search. The Flatpak and AppImage ship the engine inside.",
+      "docs": [
+        {
+          "title": "Security",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/uqbit/blob/main/SECURITY.md"
+        },
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/uqbit/blob/main/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "reelo",
+      "name": "reelo",
+      "cat": "uq",
+      "icon": "/assets/img/reelo.webp",
+      "lang": "C++ · Qt Quick",
+      "ver": "v0.2.0",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux desktop",
+        "CLI",
+        "Flatpak",
+        "AppImage"
+      ],
+      "tag": "uQ's media player: mpv's engine in a Qt Quick window, with MPRIS.",
+      "what": "reelo plays videos, music and streams with libmpv, so it plays every format mpv plays. Its window takes its colours, corners and fonts from uQ's theme and changes with it live. It works with uQ's media controls, playerctl and your media keys, resumes where you stopped, and plays the next file in the folder.",
+      "shots": [
+        {
+          "src": "/assets/img/shot-reelo-1.webp",
+          "caption": "Playing a video"
+        },
+        {
+          "src": "/assets/img/shot-reelo-2.webp",
+          "caption": "The start screen"
+        },
+        {
+          "src": "/assets/img/shot-reelo-3.webp",
+          "caption": "Playing music"
+        }
+      ],
+      "features": [
+        {
+          "title": "Plays what mpv plays",
+          "text": "Local files, folders and streams, with yt-dlp for sites like YouTube."
+        },
+        {
+          "title": "Start screen",
+          "text": "The newest videos and music in your library folder, one click to play."
+        },
+        {
+          "title": "Folder queue",
+          "text": "Opening one file queues the rest of its folder in natural order."
+        },
+        {
+          "title": "Resume",
+          "text": "Remembers where you stopped and forgets files that played to the end."
+        },
+        {
+          "title": "Subtitles and tracks",
+          "text": "Matching subtitle files load by themselves; cycle tracks with V and A."
+        },
+        {
+          "title": "MPRIS 2",
+          "text": "uQ's media widget, playerctl and media keys control it."
+        }
+      ],
+      "install": [
+        {
+          "label": "Arch (AUR)",
+          "code": "yay -S reelo"
+        },
+        {
+          "label": "Flatpak",
+          "code": "flatpak install --user reelo.flatpak"
+        },
+        {
+          "label": "AppImage",
+          "code": "chmod +x reelo-x86_64.AppImage\n./reelo-x86_64.AppImage"
+        }
+      ],
+      "installNote": "Building needs Qt 6.5+ and libmpv 2. The AppImage needs yt-dlp on the system to play video pages.",
+      "docs": [
+        {
+          "title": "Security",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/reelo/blob/main/SECURITY.md"
+        },
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/reelo/blob/main/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "uqfed",
+      "repo": "uQfed",
+      "name": "uQfed",
+      "cat": "uq",
+      "lang": "CSS",
+      "ver": "v1.1.2",
+      "date": "2026-12-02",
+      "lic": "MIT",
+      "platforms": [
+        "PieFed",
+        "Any browser"
+      ],
+      "tag": "A custom theme for PieFed sites, pasted into the Additional CSS box.",
+      "what": "uQfed is a stylesheet for the Additional CSS box in PieFed's user settings. It restyles the site with seven colour themes, a card-style feed, a sliding gallery for multi-picture posts and threaded comment lines. Every option lives in one settings block at the top of the file, so you change a value and save.",
+      "shots": [
+        {
+          "src": "/assets/img/shot-uqfed-1.webp",
+          "caption": "Card feed, Matcha theme"
+        },
+        {
+          "src": "/assets/img/shot-uqfed-2.webp",
+          "caption": "Tile view, Velvet theme"
+        },
+        {
+          "src": "/assets/img/shot-uqfed-3.webp",
+          "caption": "Comment threads, Dracula theme"
+        }
+      ],
+      "features": [
+        {
+          "title": "Seven colour themes",
+          "text": "Each has a dark and a light version that follows the site's sun/moon switch."
+        },
+        {
+          "title": "Card feed",
+          "text": "Community and author above the title, with votes and comments as pills below."
+        },
+        {
+          "title": "Sliding gallery",
+          "text": "Multi-picture posts become a strip you slide sideways, with buttons and dots."
+        },
+        {
+          "title": "Thread lines",
+          "text": "A line down each level of replies that lights the path to the comment you point at."
+        },
+        {
+          "title": "Profiles",
+          "text": "Focus, dense and minimal set several options at once."
+        },
+        {
+          "title": "Hide what you skip",
+          "text": "Switches for AI posts, bots, flair, reactions and sidebar lists."
+        }
+      ],
+      "install": [
+        {
+          "label": "Paste it in",
+          "code": "1. Open Settings (the gear icon) and pick the Amethyst theme.\n2. Find the Additional CSS box.\n3. Paste in the whole of uQfed.min.css, replacing anything already there.\n4. Press Save settings."
+        },
+        {
+          "label": "Rebuild after edits",
+          "code": "uv run python tools/build.py"
+        }
+      ],
+      "installNote": "Theme choice and the on/off switches need a Chrome-based browser; others get the Matcha colours with the extras off.",
+      "docs": []
+    },
+    {
+      "id": "bindle",
+      "name": "Bindle",
+      "cat": "bindle",
+      "icon": "/assets/img/bindle.webp",
+      "lang": "Rust · Kirigami",
+      "ver": "v0.1.80",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Arch Linux",
+        "Live ISO",
+        "CLI",
+        "Linux desktop"
+      ],
+      "tag": "A setup wizard for a fresh Arch install, plus bindleUP to update everything in one run.",
+      "what": "Bindle is a wizard you run right after an archinstall desktop install, or from the Arch live ISO to install Arch itself. It shows what the installer already set up, detects your hardware, and lets you pick a profile and categories of packages, drivers, tools and tweaks. You see exactly what will change before it applies, and every apply takes a snapshot you can undo. It also ships bindleUP, which updates packages, the AUR, Flatpak and firmware in one run with one password.",
+      "features": [
+        {
+          "title": "Live ISO installer",
+          "text": "One wizard asks for network, desktop, disk and user, then installs Arch and your apps."
+        },
+        {
+          "title": "Profiles and categories",
+          "text": "Start from minimal or desktop, add gaming or developer, then tick categories."
+        },
+        {
+          "title": "Review before apply",
+          "text": "Shows exactly what will change, then applies it."
+        },
+        {
+          "title": "Snapshots and undo",
+          "text": "Each apply takes a snapshot that bindle undo can revert."
+        },
+        {
+          "title": "bindleUP updater",
+          "text": "Arch news, packages, AUR, Flatpak and firmware in one run, with one password."
+        },
+        {
+          "title": "Desktop window",
+          "text": "bindle-gui runs the whole wizard in a Kirigami window; the terminal wizard stays."
+        }
+      ],
+      "install": [
+        {
+          "label": "Live ISO",
+          "code": "curl -fsSLO https://github.com/asafelobotomy/bindle/releases/latest/download/install.sh\nbash install.sh"
+        },
+        {
+          "label": "AUR (existing install)",
+          "code": "yay -S bindle"
+        },
+        {
+          "label": "Update everything",
+          "code": "bindleup --check\nbindleup"
+        }
+      ],
+      "installNote": "Arch Linux and derivatives only. The live ISO route needs a network connection, and the desktop window needs Qt 6 and Kirigami.",
+      "docs": [
+        {
+          "title": "Installing from the live ISO",
+          "path": "docs/ISO.md",
+          "url": "https://github.com/asafelobotomy/bindle/blob/main/docs/ISO.md"
+        },
+        {
+          "title": "Applying changes, snapshots and undo",
+          "path": "docs/APPLY.md",
+          "url": "https://github.com/asafelobotomy/bindle/blob/main/docs/APPLY.md"
+        },
+        {
+          "title": "bindleUP: updating everything",
+          "path": "docs/UPGRADE.md",
+          "url": "https://github.com/asafelobotomy/bindle/blob/main/docs/UPGRADE.md"
+        },
+        {
+          "title": "Bindle, bindleUP and bindaru",
+          "path": "docs/FAMILY.md",
+          "url": "https://github.com/asafelobotomy/bindle/blob/main/docs/FAMILY.md"
+        },
+        {
+          "title": "Catalog format",
+          "path": "docs/CATALOG.md",
+          "url": "https://github.com/asafelobotomy/bindle/blob/main/docs/CATALOG.md"
+        },
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/bindle/blob/main/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "bindaru",
+      "name": "bindaru",
+      "cat": "bindle",
+      "icon": "/assets/img/bindaru.webp",
+      "lang": "Rust · Kirigami",
+      "ver": "v0.1.19",
+      "date": "2026-12-05",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Arch Linux",
+        "Linux desktop",
+        "CLI",
+        "uQ Settings"
+      ],
+      "tag": "A store for pacman and AUR packages that shows you every AUR recipe before it installs.",
+      "what": "bindaru is the store in the Bindle family: find, install and remove single packages from the Arch repositories and the AUR, and manage your repositories. It never upgrades the system; that is bindleUP's job, and bindaru sends you there when your package lists are out of date. Every AUR install stops at a review of the PKGBUILD, a scan for risky patterns and trust signals, and you must confirm it.",
+      "features": [
+        {
+          "title": "AUR review gate",
+          "text": "PKGBUILD, risky-pattern scan and trust signals before every AUR install."
+        },
+        {
+          "title": "One password per action",
+          "text": "Every root step goes through its own polkit helper, never sudo."
+        },
+        {
+          "title": "AUR builds as you",
+          "text": "Builds run as your user; the helper only installs the result."
+        },
+        {
+          "title": "Repository manager",
+          "text": "Switch multilib and testing, or add signed HTTPS repositories."
+        },
+        {
+          "title": "Safe removals",
+          "text": "Won't remove base or your only kernel, and says what goes with key packages."
+        },
+        {
+          "title": "Scan with oysterAV",
+          "text": "Hand installed files to oysterAV, by hand or after every install."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S bindaru"
+        },
+        {
+          "label": "From source",
+          "code": "cargo build --release --workspace"
+        },
+        {
+          "label": "Try it",
+          "code": "bindaru search firefox\nbindaru install --aur paru-bin --dry-run --json"
+        }
+      ],
+      "installNote": "The window needs Qt 6 and Kirigami 6, so it builds on Arch. uQ is optional and adds a Software page to uQ Settings.",
+      "docs": [
+        {
+          "title": "Security",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/bindaru/blob/main/SECURITY.md"
+        },
+        {
+          "title": "uQ Settings page",
+          "path": "uq/README.md",
+          "url": "https://github.com/asafelobotomy/bindaru/blob/main/uq/README.md"
+        }
+      ]
+    },
+    {
+      "id": "crumbs",
+      "name": "crumBS",
+      "cat": "system",
+      "lang": "Rust",
+      "ver": "v0.8.8",
+      "date": "2026-12-03",
+      "lic": "GPL-3.0-or-later",
+      "platforms": [
+        "Linux CLI",
+        "MCP server",
+        "uQ desktop"
+      ],
+      "tag": "Find app leftovers, caches and system bloat on Linux, and move what you pick to the trash.",
+      "what": "crumBS lists the apps on your system from pacman, Flatpak, AppImage and stray .desktop files, finds the files they leave behind, and finds space you can reclaim. It shows every path with its size and reason before it acts, sends files to the trash, and keeps a history so you can restore them. crumbs mcp lets AI agents such as Claude look and prepare clean-ups, but nothing changes until you approve the exact plan. It is pre-alpha software.",
+      "features": [
+        {
+          "title": "Full uninstall",
+          "text": "Removes an app with its leftovers, including system ones in /etc and /opt."
+        },
+        {
+          "title": "Reclaim space",
+          "text": "Caches, browser and dev caches, old AppImages, logs, containers and more."
+        },
+        {
+          "title": "Trash first",
+          "text": "Files go to the trash, and crumbs restore puts them back."
+        },
+        {
+          "title": "Preview everything",
+          "text": "Every path, size and reason is shown before anything is removed."
+        },
+        {
+          "title": "MCP server",
+          "text": "Agents can read and plan; every change needs your yes in the client."
+        },
+        {
+          "title": "Several distros",
+          "text": "Arch, Debian, Ubuntu and Fedora, plus Flatpak, Snap and AppImage."
+        }
+      ],
+      "install": [
+        {
+          "label": "AUR",
+          "code": "yay -S crum-bs\n# or the release binary:\nyay -S crum-bs-bin"
+        },
+        {
+          "label": "From source",
+          "code": "cargo build --release\n./target/release/crumbs --help"
+        },
+        {
+          "label": "Claude Code",
+          "code": "claude mcp add crumbs -- crumbs mcp"
+        }
+      ],
+      "installNote": "The AUR is the only supported install route; each release also has a static x86_64 binary. Root steps need a graphical polkit agent.",
+      "docs": [
+        {
+          "title": "JSON output and MCP tools",
+          "path": "docs/json-schema.md",
+          "url": "https://github.com/asafelobotomy/crumbs/blob/main/docs/json-schema.md"
+        },
+        {
+          "title": "Security",
+          "path": "SECURITY.md",
+          "url": "https://github.com/asafelobotomy/crumbs/blob/main/SECURITY.md"
+        },
+        {
+          "title": "Changelog",
+          "path": "CHANGELOG.md",
+          "url": "https://github.com/asafelobotomy/crumbs/blob/main/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "cirrusux",
+      "repo": "CirrusUX",
+      "name": "CirrusUX",
+      "cat": "system",
+      "icon": "/assets/img/cirrusux.webp",
+      "lang": "Go · Svelte",
+      "ver": "v0.10.0",
+      "date": "2026-11-19",
+      "lic": "AGPL-3.0-or-later",
+      "platforms": [
+        "Debian / Ubuntu server",
+        "Web panel",
+        "amd64 · arm64"
+      ],
+      "tag": "A self-hosting web panel for power and wake, services, backups, apps and Git hosting.",
+      "what": "CirrusUX is a web panel for a Linux server you host yourself. It runs on the server, or on a small always-on machine beside a server that sleeps to save power; the panel answers from the last report and can wake the server. The agent on the server never listens on a port, and root actions go through a small helper with fixed commands. Sign-in comes from Tailscale or a reverse proxy, and the panel is never opened to the internet.",
+      "features": [
+        {
+          "title": "Sleep and wake",
+          "text": "A sleep manager decides when the server may sleep; the panel can wake it."
+        },
+        {
+          "title": "Services and containers",
+          "text": "See Docker containers and start, stop or restart them."
+        },
+        {
+          "title": "Encrypted backups",
+          "text": "age-encrypted archives, a Backups page and Run backup now."
+        },
+        {
+          "title": "CirrusStore apps",
+          "text": "Install, update and remove apps on Docker or Podman from signed catalogues."
+        },
+        {
+          "title": "Git hosting",
+          "text": "Repositories over smart HTTP with access tokens, plus build pipelines."
+        },
+        {
+          "title": "Optional assistant",
+          "text": "Bring your own model: xAI, OpenAI, Anthropic, Ollama or any compatible API."
+        }
+      ],
+      "install": [
+        {
+          "label": "Install",
+          "code": "curl -fsSLO https://github.com/asafelobotomy/CirrusUX/releases/latest/download/install.sh\nless install.sh       # read it first\nsudo bash install.sh  # checks the release, then asks a few questions"
+        },
+        {
+          "label": "From source",
+          "code": "make web && make test"
+        }
+      ],
+      "installNote": "Needs a Debian or Ubuntu server with systemd, and Tailscale or a signing-in reverse proxy. A split setup also needs an always-on Linux machine for the gateway.",
+      "docs": [
+        {
+          "title": "Installing",
+          "path": "docs/INSTALL.md",
+          "url": "https://github.com/asafelobotomy/CirrusUX/blob/main/docs/INSTALL.md"
+        },
+        {
+          "title": "Configuration",
+          "path": "docs/CONFIG.md",
+          "url": "https://github.com/asafelobotomy/CirrusUX/blob/main/docs/CONFIG.md"
+        },
+        {
+          "title": "Publishing apps",
+          "path": "docs/APPS.md",
+          "url": "https://github.com/asafelobotomy/CirrusUX/blob/main/docs/APPS.md"
+        },
+        {
+          "title": "Git hosting",
+          "path": "docs/GIT.md",
+          "url": "https://github.com/asafelobotomy/CirrusUX/blob/main/docs/GIT.md"
+        },
+        {
+          "title": "Roadmap",
+          "path": "docs/ROADMAP.md",
+          "url": "https://github.com/asafelobotomy/CirrusUX/blob/main/docs/ROADMAP.md"
+        },
+        {
+          "title": "CirrusStore catalogue",
+          "path": "cirrusstore",
+          "url": "https://github.com/asafelobotomy/cirrusstore"
+        }
+      ]
+    },
     {
       "id": "romforge",
       "name": "romforge",
