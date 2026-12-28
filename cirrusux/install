@@ -1,0 +1,17 @@
+#!/bin/bash
+# Installs CirrusUX: curl -fsSL https://asafelobotomy.github.io/cirrusux/install | sudo bash
+# It only fetches and runs the current install script, which is here to read:
+# https://github.com/asafelobotomy/cirrusux/blob/main/install.sh
+main() {
+	local url=https://github.com/asafelobotomy/cirrusux/raw/main/install.sh script
+	if command -v curl >/dev/null; then
+		script=$(curl -fsSL --proto '=https' --tlsv1.2 "$url")
+	elif command -v wget >/dev/null; then
+		script=$(wget -qO- --https-only "$url")
+	else
+		echo "needs curl or wget: apt-get install curl" >&2
+		return 1
+	fi || { echo "couldn't download $url" >&2; return 1; }
+	bash -c "$script" install.sh "$@"
+}
+main "$@"
