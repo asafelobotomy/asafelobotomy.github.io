@@ -972,16 +972,16 @@
       "cat": "system",
       "icon": "/assets/img/cirrusux.webp",
       "lang": "Go · Svelte",
-      "ver": "v0.11.1",
-      "date": "2026-12-11",
+      "ver": "v0.17.0",
+      "date": "2026-12-28",
       "lic": "AGPL-3.0-or-later",
       "platforms": [
-        "Debian / Ubuntu server",
+        "Server: Debian 13, Ubuntu 24.04 or 26.04",
         "Web panel",
         "amd64 · arm64"
       ],
       "tag": "A self-hosting web panel for power and wake, services, backups, apps and Git hosting.",
-      "what": "CirrusUX is a web panel for a Linux server you host yourself. It runs on the server, or on a small always-on machine beside a server that sleeps to save power; the panel answers from the last report and can wake the server. The agent on the server never listens on a port, and root actions go through a small helper with fixed commands. Sign-in comes from Tailscale or a reverse proxy, and the panel is never opened to the internet.",
+      "what": "CirrusUX is a web panel for a Linux server you host yourself. It runs on the server, or on a small always-on machine beside a server that sleeps to save power; the panel answers from the last report and can wake the server. The agent on the server never listens on a port, and root actions go through a small helper with fixed commands. Sign-in comes from Tailscale, a reverse proxy, or a password of its own on your local network, and the panel is never opened to the internet.",
       "features": [
         {
           "title": "Sleep and wake",
@@ -1018,7 +1018,7 @@
           "code": "make web && make test"
         }
       ],
-      "installNote": "Needs a Debian or Ubuntu server with systemd, and Tailscale or a signing-in reverse proxy. A split setup also needs an always-on Linux machine for the gateway.",
+      "installNote": "Needs a server with Debian 13 (recommended), or Ubuntu 24.04 or 26.04. Tailscale is optional: setup can install it, or the panel opens on your local network with its own password. A split setup also needs an always-on Linux machine for the gateway.",
       "docs": [
         {
           "title": "Installing",
