@@ -42,9 +42,7 @@
     <section><h2>Features</h2><div class="features"><div><b>Sleep and wake</b><span>A sleep manager decides when the server may sleep; the panel can wake it.</span></div><div><b>Services and containers</b><span>See Docker containers and start, stop or restart them.</span></div><div><b>Encrypted backups</b><span>age-encrypted archives, a Backups page and Run backup now.</span></div><div><b>CirrusStore apps</b><span>Install, update and remove apps on Docker or Podman from signed catalogues.</span></div><div><b>Git hosting</b><span>Repositories over smart HTTP with access tokens, plus build pipelines.</span></div><div><b>Optional assistant</b><span>Bring your own model: xAI, OpenAI, Anthropic, Ollama or any compatible API.</span></div></div></section>
     <section data-tabs><h2>Install</h2>
       <div class="tabs" role="tablist" hidden><button role="tab" type="button" aria-selected="true">Install</button><button role="tab" type="button" aria-selected="false">From source</button></div>
-      <div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">Install</p><div class="codebox"><pre>curl -fsSLO https://github.com/asafelobotomy/CirrusUX/releases/latest/download/install.sh
-less install.sh       # read it first
-sudo bash install.sh  # checks the release, then asks a few questions</pre></div></div><div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">From source</p><div class="codebox"><pre>make web &amp;&amp; make test</pre></div></div>
+      <div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">Install</p><div class="codebox"><pre>curl -fsSL https://asafelobotomy.github.io/cirrusux/install | sudo bash</pre></div></div><div role="tabpanel"><p class="eyebrow" style="margin:.4rem 0">From source</p><div class="codebox"><pre>make web &amp;&amp; make test</pre></div></div>
       <p class="inst-note">Needs a Debian or Ubuntu server with systemd, and Tailscale or a signing-in reverse proxy. A split setup also needs an always-on Linux machine for the gateway.</p>
     </section>
     

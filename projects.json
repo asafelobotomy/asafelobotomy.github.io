@@ -1011,7 +1011,7 @@
       "install": [
         {
           "label": "Install",
-          "code": "curl -fsSLO https://github.com/asafelobotomy/CirrusUX/releases/latest/download/install.sh\nless install.sh       # read it first\nsudo bash install.sh  # checks the release, then asks a few questions"
+          "code": "curl -fsSL https://asafelobotomy.github.io/cirrusux/install | sudo bash"
         },
         {
           "label": "From source",
